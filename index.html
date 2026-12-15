@@ -1320,20 +1320,21 @@ Jonathan Larkin
 </section>
 <section id="what-is-an-agent" class="slide level2 mid">
 <h2>3 · What is an agent?</h2>
-<p><strong>An agent is an LLM that emits a token to trigger a tool call.</strong> The harness picks up that token, executes the tool call, and sends the result back to the LLM.</p>
-<pre class="text"><code>you      Which of my notes mention the budget?
-model    &lt;tool_call&gt; bash: grep -l &quot;budget&quot; *.md &lt;/tool_call&gt;   ← just more tokens
-harness  runs the command → &quot;plan.md  q3-notes.md&quot;  → appends it to the context
-model    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
+<p><strong>An agent is not the LLM.</strong> It’s a thin program that sits <strong>between you and the LLM</strong>. It injects special context (instructions, the list of tools, your files), watches the output for tool-call tokens, executes the tools, and feeds the results back. <strong>In a loop.</strong></p>
+<pre class="text"><code>you    Which of my notes mention the budget?
+agent  → LLM: system prompt + tool list + your question
+LLM    &lt;tool_call&gt; bash: grep -l &quot;budget&quot; *.md &lt;/tool_call&gt;     ← just tokens
+agent  spots the tool call, runs it → &quot;plan.md  q3-notes.md&quot; → back to the LLM
+LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <ul>
-<li class="fragment">The model never <em>runs</em> anything. It only writes text; the <strong>harness</strong> acts.</li>
-<li class="fragment"><strong>Harness</strong> = the tools it may call + the system prompt + the loop. Same model, different harness, very different agent.</li>
+<li class="fragment">The LLM never <em>runs</em> anything. It only writes text; the <strong>agent</strong> acts.</li>
+<li class="fragment">Claude Code, Cowork, Hermes: each is a thin program like this around an LLM. Same LLM, different agent, very different results.</li>
 </ul>
 <div class="pullquote">
 <p>That’s it. That’s the agent loop.</p>
 </div>
 <div class="takeaway">
-<p>When an agent fails, diagnose it: the <strong>model</strong>, the <strong>tools</strong> it had, or the <strong>context</strong> it saw?</p>
+<p>When an agent fails, diagnose it: the <strong>LLM</strong>, the <strong>tools</strong> it had, or the <strong>context</strong> the agent gave it?</p>
 </div>
 </section>
 <section id="learn-the-cli" class="slide level2">
@@ -1392,7 +1393,7 @@ model    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <p>Learn the underlying loop and you learn the general case. Wrappers come and go.</p>
 </div>
 <div class="takeaway">
-<p>Pick <strong>one</strong> harness and learn it deeply. The skill transfers to all the others.</p>
+<p>Pick <strong>one</strong> agent and learn it deeply. The skill transfers to all the others.</p>
 </div>
 </section>
 <section id="learn-the-standards" class="slide level2 mid">
