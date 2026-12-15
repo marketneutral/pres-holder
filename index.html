@@ -1026,15 +1026,6 @@ Jonathan Larkin
 <h1>“As a student heading into the workforce in today’s world — what <em>minimally</em> do you need to know?”</h1>
 
 </section>
-<section id="the-arc" class="slide level2 center">
-<h2>The arc</h2>
-<ol type="1">
-<li class="fragment"><strong>WHAT IT IS</strong> — demystify the machine</li>
-<li class="fragment"><strong>WHAT TO DO ABOUT IT</strong> — skills that compound</li>
-<li class="fragment"><strong>HOW TO THINK</strong> — judgment that lasts</li>
-</ol>
-<p>Curtain: <em>your move — and do it.</em></p>
-</section>
 <section id="ai-is-doing-science" class="slide level2">
 <h2>AI is doing science</h2>
 <ul>
@@ -1045,16 +1036,11 @@ Jonathan Larkin
 </ul>
 <p>[<span class="pq-note">Navier–Stokes: the forced case (Clay statements C and D); the unforced case is open. Both 2026 results still under expert review.</span></p>
 <p>The machine is no longer just answering. <strong>It is doing science.</strong> Here is what that means — and what to do about it.</p>
-</section></section>
-<section>
-<section id="act-1-what-it-is" class="title-slide slide level1 center">
-<h1>Act 1 — WHAT IT IS</h1>
-
 </section>
 <section id="what-is-a-language-model" class="slide level2">
 <h2>1 · What is a language model?</h2>
 <ul>
-<li class="fragment"><strong>Weights are just a zip file</strong> — compressed statistical shadow of text</li>
+<li class="fragment"><strong>Weights are just a zip file</strong> — a compressed snapshot of everything humans have ever written</li>
 <li class="fragment">It predicts <strong>the next word</strong>. Again. And again.</li>
 <li class="fragment">That’s the whole trick — and it’s enough to build with</li>
 </ul>
@@ -1085,11 +1071,6 @@ Jonathan Larkin
 <p>Agent = LLM + tools + loop. Everything else is packaging.</p>
 </div>
 <p>Every “AI product” you will ever be asked to use is this loop wearing a costume.</p>
-</section></section>
-<section>
-<section id="act-2-what-to-do-about-it" class="title-slide slide level1 center">
-<h1>Act 2 — WHAT TO DO ABOUT IT</h1>
-
 </section>
 <section id="learn-the-cli" class="slide level2">
 <h2>4 · Learn the CLI</h2>
@@ -1105,10 +1086,10 @@ Jonathan Larkin
 <h2>5 · Learn the standards</h2>
 <p>The plumbing is standardizing — learn it once, use it everywhere:</p>
 <ul>
-<li class="fragment"><strong>MCP</strong> — model context protocol (tools &amp; data)</li>
-<li class="fragment"><strong>Skills</strong> — procedural memory for agents</li>
-<li class="fragment"><strong>AGENTS.md</strong> — repo-level instructions for AI</li>
-<li class="fragment"><strong>Plugins</strong> — extend, don’t rebuild</li>
+<li class="fragment"><strong>MCP</strong> — the standard for plugging tools &amp; data into AI</li>
+<li class="fragment"><strong>Skills</strong> — teach an agent a procedure once, reuse forever</li>
+<li class="fragment"><strong>AGENTS.md</strong> — a README written for AI, not humans</li>
+<li class="fragment"><strong>Plugins</strong> — add to your setup, don’t rebuild it</li>
 </ul>
 <div class="pullquote">
 <p>Standards outlive tools.</p>
@@ -1126,14 +1107,12 @@ Jonathan Larkin
 <section id="run-a-minimal-agent-from-the-cli" class="slide level2">
 <h2>7 · Run a minimal agent from the CLI</h2>
 <ul>
-<li class="fragment"><strong>Install PyAgent</strong> — from the command line, configure it</li>
 <li class="fragment"><strong>Install HermesAgent</strong> — the one helping build this deck</li>
-<li class="fragment">Run it. Break it. Read its logs. Try things.</li>
+<li class="fragment">Configure it. Run it. Break it. Read its logs. Try things.</li>
 </ul>
 <div class="pullquote">
 <p>You cannot judge what you have never driven.</p>
 </div>
-<!-- ❓ vault note (not for slide): which PyAgent package — pyagent-harness (PyPI) vs pyagent-core (pyagent.org)? J.L. said "PyAgent" twice; "PrimeAgent" in the first note presumed garble. Confirm before public. -->
 </section>
 <section id="everything-is-a-coding-agent" class="slide level2">
 <h2>8 · Everything is a coding agent</h2>
@@ -1151,17 +1130,12 @@ Jonathan Larkin
 <p><strong>Hugging Face · MLX · vLLM</strong></p>
 <ul>
 <li class="fragment">Enterprise &amp; regulated industries <strong>can’t get locked in</strong> → facility with local models is a career asset</li>
-<li class="fragment">The local stack is <em>absolutely killer</em> now — <strong>Qwen-class MoE (~30–35B, A3B)</strong> run on a laptop</li>
+<li class="fragment">The local stack is <em>absolutely killer</em> now — download <strong>open models like Qwen’s</strong> and they run on a laptop</li>
 <li class="fragment">Proof, live: <strong>every voice note behind this deck was transcribed locally</strong> — the audio never left the machine</li>
 </ul>
 <div class="pullquote">
 <p>You don’t rent intelligence. You can run it.</p>
 </div>
-</section></section>
-<section>
-<section id="act-3-how-to-think" class="title-slide slide level1 center">
-<h1>Act 3 — HOW TO THINK</h1>
-
 </section>
 <section id="theme-go-ai-native-with-your-files" class="slide level2">
 <h2>Theme · Go AI-native with your files</h2>
@@ -1180,7 +1154,7 @@ Jonathan Larkin
 <p><strong>Karpathy, March 2026</strong> — a coding agent does research on its own:</p>
 <div class="chain">
 <div class="trial">
-<p><span class="t-lab">1</span> <strong>edit</strong> the training script</p>
+<p><span class="t-lab">1</span> <strong>edit</strong> the code it is improving</p>
 </div>
 <div class="trial">
 <p><span class="t-lab">2</span> <strong>commit</strong> + train <em>exactly 5 min</em></p>
@@ -1200,7 +1174,7 @@ Jonathan Larkin
 <section id="autoresearch-the-run" class="slide level2 mid">
 <h2>10 · Autoresearch — the run</h2>
 <div class="trial keep">
-<p><span class="t-head">KEEP</span> <strong>14 of 82</strong> kept overnight · <span class="t-num">val_bpb 0.998 → 0.977 · first win: halve batch size</span></p>
+<p><span class="t-head">KEEP</span> <strong>14 of 82</strong> kept overnight · <span class="t-num">its score: 0.998 → 0.977 (lower = better) · first win: a one-line change to how it trains</span></p>
 </div>
 <div class="trial">
 <p><span class="t-head">RESET</span> <strong>68</strong> discarded — a bad idea costs one reset · <span class="t-num">last kept change: a new random seed</span> [<span class="pq-note">the loop can’t tell luck from skill</span></p>
@@ -1211,7 +1185,7 @@ Jonathan Larkin
 <section id="a-software-speed-run" class="slide level2">
 <h2>11 · A software speed-run</h2>
 <p>The components of real software — 101 in one pass:</p>
-<p><strong>authentication → backend → containerization → deployments</strong></p>
+<p><strong>authentication</strong> (login) → <strong>backend</strong> (the server) → <strong>containerization</strong> (packaging) → <strong>deployments</strong> (shipping)</p>
 <p>…plus <strong>security</strong> basics: least privilege, secrets hygiene, reversibility.</p>
 <div class="pullquote">
 <p>You can’t steer a car you’ve never opened the hood of.</p>
@@ -1230,7 +1204,7 @@ Jonathan Larkin
 <section id="the-bitter-lesson-the-final-idea" class="slide level2">
 <h2>12 · The Bitter Lesson — the final idea</h2>
 <ul>
-<li class="fragment">Decade after decade: <strong>general methods that scale beat clever hand-built ones</strong></li>
+<li class="fragment">Decade after decade: <strong>general methods that scale beat clever hand-built ones</strong> — chess, Go, vision, code: the same story every time</li>
 <li class="fragment">Bet on what improved every year for ten years</li>
 <li class="fragment">Tools change; the slope doesn’t</li>
 </ul>
