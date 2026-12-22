@@ -1107,6 +1107,142 @@ Jonathan Larkin
 <li class="fragment"><strong>Don’t drop your major. Add an agent to it.</strong> Your field teaches you which problems matter and what a good answer looks like.</li>
 </ul>
 </section>
+<section id="how-good-is-ai-at-knowledge-work" class="slide level2 mid">
+<h2>How good is AI at knowledge work?</h2>
+<p><strong>Defined here: the work of institutional investment management.</strong></p>
+<ul>
+<li class="fragment"><strong>Read the materials</strong> — the documents the industry runs on</li>
+<li class="fragment"><strong>Build the model</strong> — the analyst’s core deliverable</li>
+<li class="fragment"><strong>Do the job</strong> — the full investor workflow</li>
+<li class="fragment"><strong>Hold the credential</strong> — the CFA exams</li>
+<li class="fragment"><strong>Do paid work</strong> — real-world economic tasks</li>
+<li class="fragment"><strong>Work alone</strong> — how long, unsupervised</li>
+</ul>
+<div class="pullquote">
+<p>Not a leaderboard — an instrument panel. Six questions, one portfolio.</p>
+</div>
+<div class="takeaway">
+<p>Know these numbers before an interview — and re-check them every semester.</p>
+</div>
+</section>
+<section id="watch-16-document-parsing" class="slide level2 mid">
+<h2>Watch 1/6 · Document parsing</h2>
+<p><strong>First things first: can an AI read the materials at all?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> The bar is human annotation: <strong>1,651 pages, 10 document types</strong> — humans are the 100.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA PARSERS — today</span> Top parsers: <strong>~97/100</strong> overall (Dec 2026 leaderboard tracking). The remaining gap is where humans still win: <strong>complex nested tables, dense formulas</strong>.</p>
+</div>
+<ul>
+<li class="fragment">The unglamorous choke-point for finance AI: <strong>10-Ks, filings, decks, research PDFs</strong> — garbage in, <strong>garbage analysis out</strong></li>
+</ul>
+<div class="takeaway">
+<p>Before you trust an AI answer about a filing, make it show you the parsed page.</p>
+</div>
+</section>
+<section id="watch-26-mbabench" class="slide level2 mid">
+<h2>Watch 2/6 · MBABench</h2>
+<p><strong>Can it build the model — the workbook a VP can audit and build on?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> 100% — by construction: experts wrote the tasks and the answer keys. The hard ones take <strong>13 hours</strong> (longest: 33). <em>“Signing off stays a human job — for now.”</em></p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA AGENT — today</span> <strong>16% pass</strong> — best of 20 agents; hard tasks: <strong>5%</strong>. Simple models ≈ a capable junior analyst; complex models still trip them.</p>
+</div>
+<div class="pq-note">
+<p>mbabench.org · NeurIPS 2026 · survey of 63 senior modelers (Jul 2026): <strong>none</strong> would sign off on an AI-built model for high-stakes decisions without human review</p>
+</div>
+<div class="takeaway">
+<p>Open the leaderboard. Then give an agent the easiest task yourself — and watch the slope, not this month’s score.</p>
+</div>
+</section>
+<section id="watch-36-frontierfinance" class="slide level2 mid">
+<h2>Watch 3/6 · FrontierFinance</h2>
+<p><strong>Can it do the investor’s whole job — screening to catalyst monitoring?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> 100% — by construction: <strong>11,543 rubrics</strong> written by finance professionals define what a complete answer is.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA SYSTEM — today</span> <strong>50.8%</strong> — best system (Samaya’s agent, vendor-reported); best frontier model: Claude Fable 5 at <strong>49.2%</strong>. Half the expert rubric is still on the table.</p>
+</div>
+<ul>
+<li class="fragment">Spans the full workflow — modeling, sector/macro, earnings, research, catalyst monitoring, screening: 220 queries, the largest open finance benchmark of its kind</li>
+</ul>
+<div class="takeaway">
+<p>Read one query and its rubrics. That is what “a complete answer” means — in the job you are studying for.</p>
+</div>
+</section>
+<section id="watch-46-the-cfa-exams" class="slide level2 mid">
+<h2>Watch 4/6 · The CFA exams</h2>
+<p><strong>Can it hold the credential every analyst stacks?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> <strong>~40–45%</strong> of candidates pass each level (2025–26 averages) — the credential is hard by design.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA MODELS — today</span> Reasoning models <strong>clear all three levels</strong>: Gemini 3.0 Pro — <strong>97.6%</strong> on Level I (a record); GPT-5 — <strong>94.3%</strong> on Level II. Two years ago, GPT-4 passed Level I and failed Level II.</p>
+</div>
+<ul>
+<li class="fragment">980 questions from official mock exams, Levels I–III — the same pass/fail criteria as the real thing</li>
+</ul>
+<div class="takeaway">
+<p>Passing the exam is not doing the job — on real workbooks (Watch 2/6), the best agent passes 16%.</p>
+</div>
+</section>
+<section id="watch-56-gdpval" class="slide level2 mid">
+<h2>Watch 5/6 · GDPval</h2>
+<p><strong>Is it doing paid work — or just acing tests?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> 100% — the reference: expert deliverables (<strong>14+ years’</strong> experience) are the bar, graded <strong>blind, side by side</strong>.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA MODELS — today</span> <strong>Approaching expert deliverable quality</strong> — and improving <strong>roughly linearly</strong> over time (OpenAI).</p>
+</div>
+<ul>
+<li class="fragment">44 occupations across the top 9 sectors of US GDP — 1,320 tasks built from real work products: legal briefs, engineering blueprints, support conversations</li>
+</ul>
+<div class="pullquote">
+<p>Capabilities compound. Adoption diffuses. GDPval measures the second curve — the one that pays.</p>
+</div>
+<div class="takeaway">
+<p>When a model claims “expert level,” ask: which benchmark — and is that capability, or work that got done?</p>
+</div>
+</section>
+<section id="watch-66-metr-time-horizons" class="slide level2 mid">
+<h2>Watch 6/6 · METR time horizons</h2>
+<p><strong>How long can it work alone?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> 100% — at their own pace: human-expert time <strong>is</strong> the yardstick; every task runs on a professional’s real clock.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA AGENTS — today</span> The <strong>50% time horizon</strong> — task length an agent finishes half the time — has <strong>doubled ~every 7 months</strong> for six years.</p>
+</div>
+<ul>
+<li class="fragment">The autonomy slope <strong>is</strong> the labor-substitution rate. (METR’s public feed froze Sep 2026 — watch the methodology, not a feed.)</li>
+</ul>
+<div class="pullquote">
+<p>When the horizon passes the tasks in your first job, the entry-level changes. Bet on the slope.</p>
+</div>
+<div class="takeaway">
+<p>Track one slope this semester: task length at 50% reliability. You will see the entry-level move before the job postings do.</p>
+</div>
+</section>
+<section id="field-check-who-is-actually-using-ai" class="slide level2 mid">
+<h2>Field check · Who is actually using AI?</h2>
+<p><strong>The benchmarks ask what AI can do. This asks what the industry does.</strong></p>
+<div class="trial big">
+<p><span class="t-head">THE SURVEY — Goldman Sachs Prime Services, Dec 2026</span> <strong>273 hedge funds, $1.2T AUM.</strong> GenAI adoption: <strong>26% (2024) → 99% (June 2026)</strong>.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">BUT</span> Only <strong>20%</strong> use it to suggest new investment ideas. Goldman’s finding: AI is bought for <strong>efficiency, not returns</strong> — few report better performance.</p>
+</div>
+<div class="pullquote">
+<p>Adoption is exponential. P&amp;L impact is linear. That gap is the trade.</p>
+</div>
+<div class="takeaway">
+<p>Ask in every interview: what does your firm actually use AI for — and what does it move?</p>
+</div>
+</section>
 <section id="an-opinionated-answer" class="slide level2 center">
 <h2>An opinionated answer</h2>
 <div class="bigq">
@@ -1331,92 +1467,6 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <p>Build things that get <strong>better</strong> when the model gets better.</p>
 </div>
 </section>
-<section id="watch-15-mbabench" class="slide level2 mid">
-<h2>Watch 1/5 · MBABench</h2>
-<p><strong>Five benchmarks, one question: is AI taking the job? First — can it build the model?</strong></p>
-<div class="trial big">
-<p><span class="t-head">HUMAN — the bar</span> 101 expert-written tasks; the hard ones take <strong>13 hours</strong> (longest: 33). <em>“Owning the model and signing off stays human jobs — for now.”</em></p>
-</div>
-<div class="trial big">
-<p><span class="t-head">SOTA AGENT — today</span> <strong>16% pass</strong> — best of 20 agents; hard tasks: <strong>5%</strong>. Simple models ≈ a capable junior analyst; complex models still trip them.</p>
-</div>
-<div class="pq-note">
-<p>mbabench.org · NeurIPS 2026 · survey of 63 senior modelers (Jul 2026): <strong>none</strong> would sign off on an AI-built model for high-stakes decisions without human review</p>
-</div>
-<div class="takeaway">
-<p>Open the leaderboard. Then give an agent the easiest task yourself — and watch the slope, not this month’s score.</p>
-</div>
-</section>
-<section id="watch-25-frontierfinance" class="slide level2 mid">
-<h2>Watch 2/5 · FrontierFinance</h2>
-<p><strong>Can it do the investor’s whole job — screening to catalyst monitoring?</strong></p>
-<div class="trial big">
-<p><span class="t-head">HUMAN — the bar</span> The bar is expert judgment: <strong>11,543 rubrics</strong> by finance professionals — <em>“would an analyst call this complete?”</em></p>
-</div>
-<div class="trial big">
-<p><span class="t-head">SOTA SYSTEM — today</span> <strong>50.8%</strong> — best system (Samaya’s agent, vendor-reported); best frontier model: Claude Fable 5 at <strong>49.2%</strong>. Half the expert rubric is still on the table.</p>
-</div>
-<ul>
-<li class="fragment">Spans the full workflow — modeling, sector/macro, earnings, research, catalyst monitoring, screening: 220 queries, the largest open finance benchmark of its kind</li>
-</ul>
-<div class="takeaway">
-<p>Read one query and its rubrics. That is what “a complete answer” means — in the job you are studying for.</p>
-</div>
-</section>
-<section id="watch-35-gdpval" class="slide level2 mid">
-<h2>Watch 3/5 · GDPval</h2>
-<p><strong>Is it doing paid work — or just acing tests?</strong></p>
-<div class="trial big">
-<p><span class="t-head">HUMAN — the bar</span> Industry experts — <strong>14+ years’</strong> average experience — wrote every task, and grade model deliverables <strong>blind, side by side</strong>.</p>
-</div>
-<div class="trial big">
-<p><span class="t-head">SOTA MODELS — today</span> <strong>Approaching expert deliverable quality</strong> — and improving <strong>roughly linearly</strong> over time (OpenAI).</p>
-</div>
-<ul>
-<li class="fragment">44 occupations across the top 9 sectors of US GDP — 1,320 tasks built from real work products: legal briefs, engineering blueprints, support conversations</li>
-</ul>
-<div class="pullquote">
-<p>Capabilities compound. Adoption diffuses. GDPval measures the second curve — the one that pays.</p>
-</div>
-<div class="takeaway">
-<p>When a model claims “expert level,” ask: which benchmark — and is that capability, or work that got done?</p>
-</div>
-</section>
-<section id="watch-45-document-parsing" class="slide level2 mid">
-<h2>Watch 4/5 · Document parsing</h2>
-<p><strong>Can it read the documents your industry runs on?</strong></p>
-<div class="trial big">
-<p><span class="t-head">HUMAN — the bar</span> The bar is human annotation: <strong>1,651 pages, 10 document types</strong> — humans are the 100.</p>
-</div>
-<div class="trial big">
-<p><span class="t-head">SOTA PARSERS — today</span> Top parsers: <strong>~97/100</strong> overall (Dec 2026 leaderboard tracking). The remaining gap is where humans still win: <strong>complex nested tables, dense formulas</strong>.</p>
-</div>
-<ul>
-<li class="fragment">The unglamorous choke-point for finance AI: <strong>10-Ks, filings, decks, research PDFs</strong> — garbage in, <strong>garbage analysis out</strong></li>
-</ul>
-<div class="takeaway">
-<p>Before you trust an AI answer about a filing, make it show you the parsed page.</p>
-</div>
-</section>
-<section id="watch-55-metr-time-horizons" class="slide level2 mid">
-<h2>Watch 5/5 · METR time horizons</h2>
-<p><strong>How long can it work alone?</strong></p>
-<div class="trial big">
-<p><span class="t-head">HUMAN — the bar</span> The yardstick is <strong>human-expert time</strong>: every task is calibrated to how long a professional needs to do it.</p>
-</div>
-<div class="trial big">
-<p><span class="t-head">SOTA AGENTS — today</span> The <strong>50% time horizon</strong> — task length an agent finishes half the time — has <strong>doubled ~every 7 months</strong> for six years.</p>
-</div>
-<ul>
-<li class="fragment">The autonomy slope <strong>is</strong> the labor-substitution rate. (METR’s public feed froze Sep 2026 — watch the methodology, not a feed.)</li>
-</ul>
-<div class="pullquote">
-<p>When the horizon passes the tasks in your first job, the entry-level changes. Bet on the slope.</p>
-</div>
-<div class="takeaway">
-<p>Track one slope this semester: task length at 50% reliability. You will see the entry-level move before the job postings do.</p>
-</div>
-</section>
 <section id="the-stack-at-cimc-and-why" class="slide level2 mid">
 <h2>The stack at CIMC, and why</h2>
 <p><em>(case-study slide — details J.L.)</em></p>
@@ -1426,6 +1476,23 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <li class="fragment">the boring parts that matter: logging, rollback, limits</li>
 </ul>
 <p><em>Theory → practice in one picture.</em></p>
+</section>
+<section id="future-directions" class="slide level2 mid">
+<h2>Future directions</h2>
+<p><strong>The slopes to watch after graduation.</strong></p>
+<ul>
+<li class="fragment"><strong>Swarms</strong>: chat AI → one agent → <strong>swarms of agents</strong> coordinating</li>
+<li class="fragment"><strong>Cyber</strong>: threats went exponential, so the defense must too — a decade-long tailwind</li>
+<li class="fragment"><strong>Recursive self-improvement</strong>: keep interacting with your agent; make it better and better</li>
+<li class="fragment"><strong>Give up faster</strong>: if something isn’t going exponential, move to the next idea</li>
+<li class="fragment"><strong>Transparency</strong>: AI now scans 15,000 papers in a field — fraud gets found out</li>
+</ul>
+<div class="pullquote">
+<p>Money can translate into labor directly.</p>
+</div>
+<div class="takeaway">
+<p>Pick two of these. Re-read them every year — and watch which ones compound.</p>
+</div>
 </section>
 <section id="your-move" class="slide level2 center">
 <h2>Your move</h2>
@@ -1451,6 +1518,11 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <li>MIT, <a href="https://missing.csail.mit.edu"><em>The Missing Semester of Your CS Education</em></a>, missing.csail.mit.edu</li>
 <li>Shopify/liquid <a href="https://github.com/Shopify/liquid/pull/2056">PR #2056</a>: the Liquid autoresearch result</li>
 <li><a href="https://mbabench.org">MBABench</a> — evaluating AI agents on building financial spreadsheets (NeurIPS 2026)</li>
+<li><a href="https://arxiv.org/abs/2509.04468"><em>Evaluating LLMs for Financial Reasoning: A CFA-Based Benchmark Study</em></a> — 1,560 official mock-exam questions, Levels I–III</li>
+<li><a href="https://arxiv.org/abs/2512.08270"><em>Reasoning models ace the CFA exams</em></a> — 980 mock-exam questions; Level I record 97.6%</li>
+<li>Goldman Sachs Prime Services Consulting — hedge-fund GenAI survey: 273 funds, $1.2T AUM (Dec 2026), via CNBC</li>
+<li>CFA pass rates: Kaplan Schweser (2025 averages: L1 44.3%, L2 42.0%) · EduFite (2026 windows)</li>
+<li><a href="https://huggingface.co/datasets/samaya-ai/FrontierFinance">FrontierFinance</a> — 220 expert queries, 11,543 rubrics across the investor workflow</li>
 <li><a href="https://huggingface.co/datasets/samaya-ai/FrontierFinance">FrontierFinance</a> — 220 expert queries, 11,543 rubrics across the investor workflow</li>
 <li><a href="https://openai.com/index/gdpval/">GDPval</a> — OpenAI, real-world economically valuable tasks across 44 occupations</li>
 <li><a href="https://github.com/opendatalab/OmniDocBench">OmniDocBench</a> — document parsing benchmark (CVPR 2025)</li>
