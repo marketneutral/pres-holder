@@ -1334,13 +1334,14 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <section id="watch-15-mbabench" class="slide level2 mid">
 <h2>Watch 1/5 · MBABench</h2>
 <p><strong>Five benchmarks, one question: is AI taking the job? First — can it build the model?</strong></p>
-<ul>
-<li class="fragment"><strong>MBABench</strong>: expert-written financial spreadsheets, built from scratch — 101 tasks, 6 fields of finance</li>
-<li class="fragment">The bar is professional: every number right <strong>and</strong> the workbook meets the quality bar (129 criteria, 12 categories)</li>
-<li class="fragment">Hard tasks take experts <strong>13 hours</strong> (the longest: 33). Best agent today: <strong>16%</strong> pass — of 20 tested</li>
-</ul>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> 101 expert-written tasks; the hard ones take <strong>13 hours</strong> (longest: 33). <em>“Owning the model and signing off stays human jobs — for now.”</em></p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA AGENT — today</span> <strong>16% pass</strong> — best of 20 agents; hard tasks: <strong>5%</strong>. Simple models ≈ a capable junior analyst; complex models still trip them.</p>
+</div>
 <div class="pq-note">
-<p>mbabench.org · NeurIPS 2026 · the other four: FrontierFinance · GDPval · document parsing · METR</p>
+<p>mbabench.org · NeurIPS 2026 · survey of 63 senior modelers (Jul 2026): <strong>none</strong> would sign off on an AI-built model for high-stakes decisions without human review</p>
 </div>
 <div class="takeaway">
 <p>Open the leaderboard. Then give an agent the easiest task yourself — and watch the slope, not this month’s score.</p>
@@ -1349,10 +1350,14 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <section id="watch-25-frontierfinance" class="slide level2 mid">
 <h2>Watch 2/5 · FrontierFinance</h2>
 <p><strong>Can it do the investor’s whole job — screening to catalyst monitoring?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> The bar is expert judgment: <strong>11,543 rubrics</strong> by finance professionals — <em>“would an analyst call this complete?”</em></p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA SYSTEM — today</span> <strong>50.8%</strong> — best system (Samaya’s agent, vendor-reported); best frontier model: Claude Fable 5 at <strong>49.2%</strong>. Half the expert rubric is still on the table.</p>
+</div>
 <ul>
-<li class="fragment"><strong>220 expert-crafted queries</strong>, each with expert rubrics — <strong>11,543</strong> atomic, verifiable criteria (median 27 per query)</li>
-<li class="fragment">Spans the full workflow: financial data &amp; modeling, sector/macro, earnings &amp; events, company research, coverage &amp; catalyst monitoring, screening &amp; discovery</li>
-<li class="fragment">Graded the way an analyst grades: completeness and judgment included — <em>“the largest open finance benchmark of its kind”</em></li>
+<li class="fragment">Spans the full workflow — modeling, sector/macro, earnings, research, catalyst monitoring, screening: 220 queries, the largest open finance benchmark of its kind</li>
 </ul>
 <div class="takeaway">
 <p>Read one query and its rubrics. That is what “a complete answer” means — in the job you are studying for.</p>
@@ -1361,10 +1366,14 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <section id="watch-35-gdpval" class="slide level2 mid">
 <h2>Watch 3/5 · GDPval</h2>
 <p><strong>Is it doing paid work — or just acing tests?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> Industry experts — <strong>14+ years’</strong> average experience — wrote every task, and grade model deliverables <strong>blind, side by side</strong>.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA MODELS — today</span> <strong>Approaching expert deliverable quality</strong> — and improving <strong>roughly linearly</strong> over time (OpenAI).</p>
+</div>
 <ul>
-<li class="fragment"><strong>OpenAI’s benchmark of real, economically valuable tasks</strong>: 44 occupations across the top 9 sectors of US GDP</li>
-<li class="fragment">Tasks built from the actual work of professionals averaging <strong>14 years’ experience</strong></li>
-<li class="fragment">The finding that matters for investing: frontier performance improving <strong>roughly linearly</strong> — best models approaching expert deliverable quality</li>
+<li class="fragment">44 occupations across the top 9 sectors of US GDP — 1,320 tasks built from real work products: legal briefs, engineering blueprints, support conversations</li>
 </ul>
 <div class="pullquote">
 <p>Capabilities compound. Adoption diffuses. GDPval measures the second curve — the one that pays.</p>
@@ -1376,10 +1385,14 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <section id="watch-45-document-parsing" class="slide level2 mid">
 <h2>Watch 4/5 · Document parsing</h2>
 <p><strong>Can it read the documents your industry runs on?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> The bar is human annotation: <strong>1,651 pages, 10 document types</strong> — humans are the 100.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA PARSERS — today</span> Top parsers: <strong>~97/100</strong> overall (Dec 2026 leaderboard tracking). The remaining gap is where humans still win: <strong>complex nested tables, dense formulas</strong>.</p>
+</div>
 <ul>
-<li class="fragment">The unglamorous choke-point: <strong>10-Ks, filings, decks, research PDFs</strong> — tables, formulas, reading order</li>
-<li class="fragment"><strong>OmniDocBench</strong> (CVPR 2025): the standard end-to-end parsing benchmark — 9 document types, human annotations</li>
-<li class="fragment">Parsing quality gates everything downstream: garbage in, <strong>garbage analysis out</strong></li>
+<li class="fragment">The unglamorous choke-point for finance AI: <strong>10-Ks, filings, decks, research PDFs</strong> — garbage in, <strong>garbage analysis out</strong></li>
 </ul>
 <div class="takeaway">
 <p>Before you trust an AI answer about a filing, make it show you the parsed page.</p>
@@ -1388,10 +1401,14 @@ LLM    Two files: plan.md and q3-notes.md. Want a summary?</code></pre>
 <section id="watch-55-metr-time-horizons" class="slide level2 mid">
 <h2>Watch 5/5 · METR time horizons</h2>
 <p><strong>How long can it work alone?</strong></p>
+<div class="trial big">
+<p><span class="t-head">HUMAN — the bar</span> The yardstick is <strong>human-expert time</strong>: every task is calibrated to how long a professional needs to do it.</p>
+</div>
+<div class="trial big">
+<p><span class="t-head">SOTA AGENTS — today</span> The <strong>50% time horizon</strong> — task length an agent finishes half the time — has <strong>doubled ~every 7 months</strong> for six years.</p>
+</div>
 <ul>
-<li class="fragment">The length of task — measured in <strong>human-expert time</strong> — an agent completes at 50% reliability</li>
-<li class="fragment">It has been <strong>doubling roughly every 7 months</strong> for six years: the exponential, in one number</li>
-<li class="fragment">The autonomy slope is the labor-substitution rate. (Their public page froze Sep 2026 — watch the methodology, not a feed)</li>
+<li class="fragment">The autonomy slope <strong>is</strong> the labor-substitution rate. (METR’s public feed froze Sep 2026 — watch the methodology, not a feed.)</li>
 </ul>
 <div class="pullquote">
 <p>When the horizon passes the tasks in your first job, the entry-level changes. Bet on the slope.</p>
